@@ -91,7 +91,7 @@
                 <option>General Chiropractic Care</option>
               </select>
             </label>
-            <button class="button button-primary button-full" type="submit">Request Appointment</button>
+            <button class="button button-primary button-full" type="submit" data-sticky-trigger>Request Appointment</button>
           </form>
           <p class="form-note">Prefer to speak with someone now? Call <a href="tel:17183045333">(718) 304-5333</a>.</p>
         </aside>
@@ -99,13 +99,14 @@
     </header>
 
     <main>
-      <section class="section services" id="services" data-sticky-trigger>
+      <section class="section services" id="services">
         <div class="container">
           <div class="section-heading">
             <span class="eyebrow">Our Services</span>
-            <h2>Chiropractic treatments designed to relieve pain and restore movement.</h2>
+            <h2>The Chiropractic Treatments We Offer Here At Anan Chiropractic.</h2>
             <p>
-              This landing page is focused on chiropractic care for patients looking for targeted treatment in the Bronx.
+              Explore the chiropractic treatments we provide for back pain, neck pain, sciatica, injury-related
+              discomfort, and better day-to-day mobility here in the Bronx.
             </p>
           </div>
 
@@ -134,6 +135,27 @@
               <h3>Auto Accident Chiropractic Care</h3>
               <p>Care for whiplash, back pain, and other collision-related symptoms.</p>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reviews" id="reviews">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Patient Reviews</span>
+            <h2>See What Our Bronx Patients Have To Say About Our Chiropractic Services.</h2>
+          </div>
+
+          <div class="review-grid">
+            <figure class="review-card review-image-card">
+              <img src="review-1.webp" alt="Google review from Jason Bailey for Anan Chiropractic PC" />
+            </figure>
+            <figure class="review-card review-image-card">
+              <img src="review-2.webp" alt="Google review from Lelah Aguilar for Anan Chiropractic PC" />
+            </figure>
+            <figure class="review-card review-image-card">
+              <img src="review-3.webp" alt="Google review from Nena Fortis for Anan Chiropractic PC" />
+            </figure>
           </div>
         </div>
       </section>
@@ -186,43 +208,52 @@
         </div>
       </section>
 
-      <section class="section reviews" id="reviews">
-        <div class="container">
-          <div class="section-heading">
-            <span class="eyebrow">Patient Reviews</span>
-            <h2>See What Our Bronx Patients Have To Say About Our Chiropractic Services.</h2>
-          </div>
-
-          <div class="review-grid">
-            <figure class="review-card review-image-card">
-              <img src="review-1.webp" alt="Google review from Jason Bailey for Anan Chiropractic PC" />
-            </figure>
-            <figure class="review-card review-image-card">
-              <img src="review-2.webp" alt="Google review from Lelah Aguilar for Anan Chiropractic PC" />
-            </figure>
-            <figure class="review-card review-image-card">
-              <img src="review-3.webp" alt="Google review from Nena Fortis for Anan Chiropractic PC" />
-            </figure>
-          </div>
-        </div>
-      </section>
-
       <section class="section conditions">
         <div class="container">
-          <div class="section-heading">
-            <span class="eyebrow">Common Conditions</span>
-            <h2>Support for pain, injury, and mobility issues that affect daily life.</h2>
-          </div>
+          <div class="conditions-shell">
+            <div class="conditions-copy">
+              <span class="eyebrow">Common Conditions</span>
+              <h2>Pain And Mobility Problems We Commonly Help Treat In The Bronx.</h2>
+              <p>
+                If pain, stiffness, or injury is affecting how you move through the day, our chiropractic care is built
+                to help you feel more comfortable and function better.
+              </p>
+            </div>
 
-          <div class="pill-grid">
-            <span>Back Pain</span>
-            <span>Neck Pain</span>
-            <span>Sciatica</span>
-            <span>Herniated Disc</span>
-            <span>Sports Injuries</span>
-            <span>Slip and Fall Injuries</span>
-            <span>Auto Accident Injuries</span>
-            <span>Mobility Limitations</span>
+            <div class="conditions-grid">
+              <article class="condition-card condition-card-accent">
+                <h3>Back Pain</h3>
+                <p>Support for ongoing lower back pain, tension, and discomfort that can interfere with daily activity.</p>
+              </article>
+              <article class="condition-card">
+                <h3>Neck Pain</h3>
+                <p>Care for stiffness, soreness, and limited range of motion related to posture, strain, or injury.</p>
+              </article>
+              <article class="condition-card">
+                <h3>Sciatica</h3>
+                <p>Targeted chiropractic treatment for radiating nerve pain, numbness, and pressure-related symptoms.</p>
+              </article>
+              <article class="condition-card">
+                <h3>Herniated Disc</h3>
+                <p>Personalized care focused on reducing discomfort and improving how your body moves day to day.</p>
+              </article>
+              <article class="condition-card">
+                <h3>Sports Injuries</h3>
+                <p>Help for strain, impact, and overuse injuries that affect recovery, movement, and performance.</p>
+              </article>
+              <article class="condition-card">
+                <h3>Slip And Fall Injuries</h3>
+                <p>Chiropractic care for pain and mobility issues that can show up after a fall or sudden impact.</p>
+              </article>
+              <article class="condition-card">
+                <h3>Auto Accident Injuries</h3>
+                <p>Support for whiplash, back pain, and lingering discomfort after a car accident or collision.</p>
+              </article>
+              <article class="condition-card condition-card-dark">
+                <h3>Mobility Limitations</h3>
+                <p>Focused care to help you move more freely, feel less restricted, and return to everyday routines.</p>
+              </article>
+            </div>
           </div>
         </div>
       </section>
@@ -396,7 +427,17 @@
     </footer>
 
     <div class="mobile-cta">
-      <a href="tel:17183045333">Call Now</a>
+      <a href="tel:17183045333" aria-label="Call Anan Chiropractic PC at 718 304 5333">
+        <span class="phone-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" role="img" focusable="false">
+            <path
+              d="M6.62 10.79a15.46 15.46 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1-.24c1.08.36 2.24.56 3.41.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.85 21 3 13.15 3 3.5a1 1 0 0 1 1-1H7.5a1 1 0 0 1 1 1c0 1.17.19 2.33.56 3.41a1 1 0 0 1-.25 1.01l-2.19 2.87Z"
+              fill="currentColor"
+            />
+          </svg>
+        </span>
+        <span>Call (718) 304-5333</span>
+      </a>
     </div>
 
     <script>
@@ -406,7 +447,8 @@
       if (mobileCta && stickyTrigger) {
         const toggleMobileCta = () => {
           const triggerBottom = stickyTrigger.getBoundingClientRect().bottom;
-          mobileCta.classList.toggle("is-visible", triggerBottom <= 0);
+          const hasPassedFormButton = window.scrollY > 0 && triggerBottom <= window.innerHeight;
+          mobileCta.classList.toggle("is-visible", hasPassedFormButton);
         };
 
         toggleMobileCta();
